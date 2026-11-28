@@ -2,4 +2,4 @@
 ## รูปภาพ
 
 
-![Auparima](imgs/me1.webp)
+![Auparima](images/me1.webp)
