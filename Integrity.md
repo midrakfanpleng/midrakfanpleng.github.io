@@ -1,4 +1,4 @@
-# Integrity in Information Security
+# Integrity 
 
 ### Understanding Data Accuracy, Consistency & Protection
 
