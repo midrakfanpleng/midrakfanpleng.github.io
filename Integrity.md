@@ -1,4 +1,4 @@
-# 🔐 Integrity in Information Security
+# Integrity in Information Security
 
 ### Understanding Data Accuracy, Consistency & Protection
 
@@ -8,7 +8,7 @@ Integrity is one of the three fundamental principles of Information Security. It
 
 ---
 
-## 📑 Table of Contents
+## Table of Contents
 
 1. [Introduction](#introduction)
 2. [Definition of Integrity](#definition)
@@ -160,4 +160,91 @@ Organizations use various security mechanisms to protect and verify data integri
 
 Hashing is a security technique that converts data into a fixed-length value called a hash.
 
-When the original data changes, its resulting hash will generally change as well. This allows systems to detect whether information
+When the original data changes, its resulting hash will generally change as well. This allows systems to detect whether information has been modified.
+
+**Example: Data Integrity Verification**
+
+**Original Data**
+```text
+Student Score: 85
+SHA-256 → Hash A
+```
+
+**Modified Data**
+```text
+Student Score: 95
+SHA-256 → Hash B
+```
+
+**Verification Result:**
+```text
+Hash A ≠ Hash B
+```
+
+The difference indicates that the data has changed.
+
+*Note: Hashing alone cannot identify who modified the data or prove which version is authentic.*
+
+### 6.2 Digital Signatures
+
+Digital signatures use cryptographic techniques to verify the authenticity of a digital message or document and detect unauthorized modifications.
+
+### 6.3 Access Control
+
+Access Control restricts system permissions so that only authorized users can view, modify, or delete specific information.
+
+### 6.4 Audit Logs
+
+Audit Logs record activities and changes within a system, helping administrators identify suspicious behavior and investigate unauthorized modifications.
+
+---
+
+<a id="applications"></a>
+
+## 07. Real-World Applications
+
+Integrity is essential in many industries and information systems.
+
+### Banking Systems
+Protecting account balances, financial transactions, and customer information from unauthorized changes.
+
+### Healthcare Systems
+Maintaining accurate patient records, medical histories, and treatment information.
+
+### Educational Systems
+Preventing unauthorized changes to student grades, academic records, and examination results.
+
+### E-Commerce
+Maintaining accurate product prices, orders, inventory, and payment information.
+
+### Cloud Storage
+Verifying file integrity during data storage, synchronization, and transmission.
+
+---
+
+<a id="conclusion"></a>
+
+## 08. Conclusion
+
+Integrity is a fundamental component of Information Security that focuses on maintaining the accuracy, completeness, consistency, and trustworthiness of information and systems.
+
+It protects data against unauthorized modification, deletion, or destruction, ensuring that information remains reliable and can be trusted.
+
+By implementing security mechanisms such as hashing, digital signatures, access control, audit logs, and backup systems, organizations can reduce the risk of data manipulation and maintain information integrity.
+
+> **Key Takeaway:**
+>
+> Integrity ensures that information remains accurate, complete, authentic, and protected from unauthorized modification.
+
+---
+
+## Further Reading & References
+
+1. [NIST – Integrity Glossary](https://csrc.nist.gov/glossary/term/integrity)
+2. [NIST – Data Integrity](https://csrc.nist.gov/glossary/term/data_integrity)
+3. [NIST SP 800-12 Rev. 1 – An Introduction to Information Security](https://csrc.nist.gov/pubs/sp/800/12/r1/final)
+4. [NIST SP 1800-26 – Data Integrity](https://www.nccoe.nist.gov/publication/1800-26/VolA/1800-26A.html)
+
+---
+
+<sub>Document: Integrity.md | Category: Cybersecurity & Information Security</sub>
