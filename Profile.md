@@ -1,7 +1,7 @@
 ## Profile
 - Name : Auparima Itthianuntakasem
 - Nick Name : Pleng
-- อายุ: 22 ปี
+- Age : 22 ปี
 
 ## รูปภาพ
 
