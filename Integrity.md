@@ -16,19 +16,19 @@ It is not simply about telling the truth. It is about ensuring that your beliefs
 
 ## Table of Contents
 
-1. [Introduction](#-01-introduction)
-2. [Definition of Integrity](#-02-definition-of-integrity)
-3. [Origin and Etymology](#-03-origin-and-etymology)
-4. [Five Core Elements](#-04-five-core-elements-of-integrity)
-5. [Real-Life Examples](#-05-real-life-examples)
-6. [Integrity vs. Honesty](#-06-integrity-vs-honesty)
-7. [Why Integrity Matters](#-07-why-integrity-matters)
-8. [How to Develop Integrity](#-08-how-to-develop-integrity)
-9. [Conclusion](#-09-conclusion)
+1. [Introduction](#01-introduction)
+2. [Definition of Integrity](#02-definition-of-integrity)
+3. [Origin and Etymology](#03-origin-and-etymology)
+4. [Five Core Elements](#04-five-core-elements)
+5. [Real-Life Examples](#05-real-life-examples)
+6. [Integrity vs. Honesty](#06-integrity-vs-honesty)
+7. [Why Integrity Matters](#07-why-integrity-matters)
+8. [How to Develop Integrity](#08-how-to-develop-integrity)
+9. [Conclusion](#09-conclusion)
 
 ---
 
-## 01. Introduction
+## 01 Introduction
 
 Integrity is one of the most important qualities of a person's character.
 
@@ -38,7 +38,7 @@ In simple terms:
 
 **Integrity = Doing the right thing, even when nobody is watching.**
 
-## 02. Definition of Integrity
+## 02 Definition of Integrity
 
 **Integrity** means being honest, responsible, fair, and consistent with your moral values.
 
@@ -55,7 +55,7 @@ In simple terms:
 - Fairness — Treating everyone equally.
 - Moral Courage — Standing up for what is right.
 
-## 03. Origin and Etymology
+## 03 Origin and Etymology
 
 The word **Integrity** originates from the Latin word *Integritas*, meaning:
 
@@ -68,7 +68,7 @@ Its deeper meaning reflects a person whose beliefs, values, words, and actions a
 
 ---
 
-## 04. Five Core Elements of Integrity
+## 04 Five Core Elements of Integrity
 
 | Element | Meaning | Thai |
 |---|---|---|
@@ -95,7 +95,7 @@ Having the courage to defend your principles, even when doing so is difficult.
 
 ---
 
-## 05. Real-Life Examples
+## 05 Real-Life Examples
 
 | Situation | Demonstration of Integrity |
 |---|---|
@@ -109,7 +109,7 @@ Having the courage to defend your principles, even when doing so is difficult.
 
 ---
 
-## 06. Integrity vs. Honesty
+## 06 Integrity vs. Honesty
 
 Although these two concepts are closely related, they are not exactly the same.
 
@@ -129,7 +129,7 @@ Honesty is an important part of integrity, but integrity goes beyond honesty.
 
 ---
 
-## 07. Why Integrity Matters
+## 07 Why Integrity Matters
 
 Integrity builds the foundation of trust between individuals, organizations, and society.
 
@@ -141,7 +141,7 @@ Integrity builds the foundation of trust between individuals, organizations, and
 
 ---
 
-## 08. How to Develop Integrity
+## 08 How to Develop Integrity
 
 Integrity can be developed through everyday decisions and actions.
 
@@ -154,7 +154,7 @@ Integrity can be developed through everyday decisions and actions.
 
 ---
 
-## 09. Conclusion
+## 09 Conclusion
 
 Integrity is more than simply being a good person.
 
