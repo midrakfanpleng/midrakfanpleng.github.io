@@ -1,177 +1,163 @@
-# Integrity — Meaning, Definition & Importance
-## Integrity is a powerful word commonly associated with honesty, strong moral principles, trustworthiness, and doing what is right — even when nobody is watching.
-**In simple terms :
-Integrity means doing the right thing, even when doing the wrong thing would be easier.**
+# 🔐 Integrity in Information Security
 
-# Integrity
-### Understanding Honesty, Character & Moral Principles
+### Understanding Data Accuracy, Consistency & Protection
 
-> **"Integrity means doing the right thing, even when doing the wrong thing would be easier."**
+> **"Integrity ensures that information remains accurate, complete, and protected from unauthorized modification."**
 
-Integrity is a fundamental value associated with honesty, strong moral principles, trustworthiness, and personal responsibility.
-
-It is not simply about telling the truth. It is about ensuring that your beliefs, words, decisions, and actions remain consistent.
+Integrity is one of the three fundamental principles of Information Security. It focuses on maintaining the accuracy, completeness, consistency, and trustworthiness of information and systems.
 
 ---
 
-## Table of Contents
+## 📑 Table of Contents
 
-1. [Introduction](#01-introduction)
-2. [Definition of Integrity](#02-definition-of-integrity)
-3. [Origin and Etymology](#03-origin-and-etymology)
-4. [Five Core Elements](#04-five-core-elements)
-5. [Real-Life Examples](#05-real-life-examples)
-6. [Integrity vs. Honesty](#06-integrity-vs-honesty)
-7. [Why Integrity Matters](#07-why-integrity-matters)
-8. [How to Develop Integrity](#08-how-to-develop-integrity)
-9. [Conclusion](#09-conclusion)
+1. [Introduction](#introduction)
+2. [Definition of Integrity](#definition)
+3. [Integrity in the CIA Triad](#cia-triad)
+4. [Types of Integrity](#types)
+5. [Common Threats to Integrity](#threats)
+6. [How to Protect Data Integrity](#protection)
+7. [Real-World Applications](#applications)
+8. [Conclusion](#conclusion)
 
 ---
 
-## 01 Introduction
+<a id="introduction"></a>
 
-Integrity is one of the most important qualities of a person's character.
+## 01. Introduction
 
-It represents the ability to maintain strong moral principles and make ethical decisions, even when facing pressure, difficulties, or personal disadvantages.
+Integrity is a fundamental principle of Information Security that ensures information remains accurate, complete, and reliable.
 
-In simple terms:
+It protects data from unauthorized modification, deletion, or destruction, whether caused intentionally or accidentally.
 
-**Integrity = Doing the right thing, even when nobody is watching.**
+Integrity plays an essential role in maintaining trust in information systems, databases, applications, and digital communication.
 
-## 02 Definition of Integrity
+**In simple terms:**
 
-**Integrity** means being honest, responsible, fair, and consistent with your moral values.
+Integrity means ensuring that information remains correct and unchanged unless modifications are properly authorized.
 
-### Thai Meaning
-- ความซื่อสัตย์
-- ความสุจริต
-- ความมีคุณธรรม
-- ความยึดมั่นในหลักการที่ถูกต้อง
+---
+
+<a id="definition"></a>
+
+## 02. Definition of Integrity
+
+**Integrity** refers to the protection of information against improper modification or destruction while ensuring its accuracy, consistency, completeness, and authenticity.
+
+It ensures that data is only modified by authorized individuals or processes and that any changes are properly controlled.
 
 ### Key Characteristics
-- Honesty — Being truthful.
-- Accountability — Taking responsibility.
-- Consistency — Staying true to your values.
-- Fairness — Treating everyone equally.
-- Moral Courage — Standing up for what is right.
 
-## 03 Origin and Etymology
+- **Accuracy:** Information must be correct and free from errors.
+- **Completeness:** Information must not be missing or improperly deleted.
+- **Consistency:** Information must remain logically consistent across systems.
+- **Authenticity:** Information must be genuine and verifiable.
+- **Authorization:** Only permitted users or processes should modify information.
 
-The word **Integrity** originates from the Latin word *Integritas*, meaning:
+### Examples
 
-- Wholeness
-- Completeness
-- Soundness
-- Being untouched or uncorrupted
-
-Its deeper meaning reflects a person whose beliefs, values, words, and actions are aligned.
+- Bank account balances must not be changed without authorization.
+- Student grades must not be modified by unauthorized users.
+- Database records must not be deleted or altered without permission.
+- Files must remain unchanged during storage and transmission.
 
 ---
 
-## 04 Five Core Elements of Integrity
+<a id="cia-triad"></a>
 
-| Element | Meaning | Thai |
+## 03. Integrity in the CIA Triad
+
+The CIA Triad is a fundamental model in Information Security consisting of three core principles.
+
+| Principle | Definition | Main Purpose |
 |---|---|---|
-| Honesty | Being truthful | ความซื่อสัตย์ |
-| Accountability | Accepting responsibility | ความรับผิดชอบ |
-| Consistency | Maintaining principles | ความสม่ำเสมอ |
-| Fairness | Treating people equally | ความยุติธรรม |
-| Moral Courage | Standing up for what is right | ความกล้ายืนหยัดในสิ่งที่ถูกต้อง |
+| Confidentiality | Protecting information from unauthorized access | Keeping information private |
+| Integrity | Protecting information from unauthorized modification | Maintaining data accuracy |
+| Availability | Ensuring information is accessible when needed | Keeping systems accessible |
 
-### 1. Honesty
-Being truthful and transparent without lying, cheating, or misleading others.
+### The Three Principles
 
-### 2. Accountability
-Accepting responsibility for your decisions, mistakes, and actions.
+**1. Confidentiality**
 
-### 3. Consistency
-Maintaining the same values and principles regardless of the situation.
+Ensures that sensitive information is only accessible to authorized individuals.
 
-### 4. Fairness
-Treating people fairly and making decisions without favoritism.
+**2. Integrity**
 
-### 5. Moral Courage
-Having the courage to defend your principles, even when doing so is difficult.
+Ensures that information remains accurate, complete, and protected from unauthorized modification.
 
----
+**3. Availability**
 
-## 05 Real-Life Examples
+Ensures that information and systems are accessible whenever authorized users need them.
 
-| Situation | Demonstration of Integrity |
-|---|---|
-| Making a mistake at work | Admitting the mistake instead of blaming others |
-| Finding a lost wallet | Returning it to its owner |
-| Completing an assignment | Doing your own work without cheating |
-| Being asked to lie | Refusing because honesty matters |
-| Making a promise | Making an effort to keep that promise |
-
-**Key Lesson:** Integrity is revealed most clearly when you have an opportunity to do something dishonest but choose not to.
+Integrity ensures that information remains trustworthy throughout its lifecycle.
 
 ---
 
-## 06 Integrity vs. Honesty
+<a id="types"></a>
 
-Although these two concepts are closely related, they are not exactly the same.
+## 04. Types of Integrity
 
-| Honesty | Integrity |
-|---|---|
-| Telling the truth | Living according to your principles |
-| Being truthful | Being truthful and consistent |
-| Focuses on words and information | Focuses on overall character and actions |
-| Not lying to others | Not betraying your own values |
+Integrity in Information Security can be divided into two important areas.
+
+### 4.1 Data Integrity
+
+Data Integrity refers to maintaining the accuracy, consistency, and completeness of data throughout its lifecycle.
+
+It ensures that information is not modified, corrupted, or deleted without proper authorization.
 
 **Example:**
 
-- Honesty: Telling your teacher that you did not finish your assignment.
-- Integrity: Taking responsibility, accepting the consequences, and making an effort to improve.
+A bank account contains $10,000. If an attacker changes the balance to $100,000 without authorization, Data Integrity has been compromised.
 
-Honesty is an important part of integrity, but integrity goes beyond honesty.
+### 4.2 System Integrity
 
----
+System Integrity refers to maintaining the correctness and reliability of a system, ensuring that it operates according to its intended design without unauthorized modification or interference.
 
-## 07 Why Integrity Matters
+**Example:**
 
-Integrity builds the foundation of trust between individuals, organizations, and society.
-
-1. **Builds Trust** — People trust those whose actions match their words.
-2. **Creates Respect** — People respect individuals who maintain their principles.
-3. **Strengthens Character** — It helps people make ethical decisions.
-4. **Promotes Accountability** — It encourages responsibility.
-5. **Creates a Better Society** — It helps reduce dishonesty, corruption, and unfair treatment.
+An attacker modifies system files or software code to change how a program operates without the developer's authorization.
 
 ---
 
-## 08 How to Develop Integrity
+<a id="threats"></a>
 
-Integrity can be developed through everyday decisions and actions.
+## 05. Common Threats to Integrity
 
-- Be honest, even when the truth is uncomfortable.
-- Keep your promises and commitments.
-- Take responsibility for your mistakes.
-- Treat everyone fairly.
-- Stay consistent with your values.
-- Do the right thing even when nobody is watching.
+Several security threats can compromise the integrity of information and systems.
 
----
+| Threat | Description |
+|---|---|
+| Unauthorized Modification | Changing information without permission |
+| Data Deletion | Deleting information without authorization |
+| Malware | Malicious software that can modify or destroy data |
+| Ransomware | Malware that encrypts data and demands payment |
+| Human Error | Accidental modification or deletion caused by users |
+| SQL Injection | An attack that may allow unauthorized modification or deletion of database records |
 
-## 09 Conclusion
+### Real-World Scenario
 
-Integrity is more than simply being a good person.
+An attacker gains unauthorized access to a university database and changes student grades.
 
-It is about having strong principles and remaining true to them regardless of circumstances, pressure, or personal benefit.
-
-A person with integrity does not need an audience, recognition, or rewards to do the right thing.
-
-> **"Your character is defined by what you do when nobody is watching."**
+This situation compromises Data Integrity because the information no longer reflects the original authorized records.
 
 ---
 
-### Further Reading
+<a id="protection"></a>
 
-- [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/)
-- [United Nations Office on Drugs and Crime](https://www.unodc.org/)
-- [Dictionary.com – Integrity](https://www.dictionary.com/browse/integrity)
+## 06. How to Protect Data Integrity
 
----
+Organizations use various security mechanisms to protect and verify data integrity.
 
-<sub>Document: Integrity.md | Category: Personal Values & Ethics</sub>
+| Security Mechanism | Function |
+|---|---|
+| Hashing (SHA-256) | Detecting whether data has been modified |
+| Digital Signatures | Verifying data authenticity and integrity |
+| Access Control | Restricting who can access or modify information |
+| Database Constraints | Preventing invalid or inconsistent data |
+| Audit Logs | Recording changes and activities within a system |
+| Backup & Recovery | Restoring data after damage or loss |
+
+### 6.1 Hashing
+
+Hashing is a security technique that converts data into a fixed-length value called a hash.
+
+When the original data changes, its resulting hash will generally change as well. This allows systems to detect whether information
