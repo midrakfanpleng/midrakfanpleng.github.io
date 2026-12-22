@@ -1,6 +1,6 @@
 # 01 - CCTV
 
-![CCTV]()
+![CCTV](images/CCTV.jpg)
 
 ## CCTV (Closed-Circuit Television)
 
