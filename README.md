@@ -22,3 +22,8 @@ _Steganography: การ์ดอวยพรคริสต์มาสแล�
 ### 4.  Integrity Checking in Linux
 
 ลิงก์ส่งงาน: [Integrity Checking](https://midrakfanpleng.github.io/Integrity-Checking)
+
+
+### 5.  Security Controls
+
+ลิงก์ส่งงาน: [CCTV](https://midrakfanpleng.github.io/CCTV),[Antivirus](https://midrakfanpleng.github.io/Anticvirus)
