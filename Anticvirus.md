@@ -35,7 +35,7 @@ Antivirus จัดเป็น Preventative Control เนื่องจาก
 ## รูปภาพสมาชิกในกลุ่ม
 ![Group](images/group.jpg)
 
-## รายชื่อสมาชิกในกลุ่ม Chill Guy
+## รายชื่อสมาชิกในกลุ่ม
 
 | No | Fullname | Student ID | Github Page |
 |:--:| :---     | :-------:  | :---:        |
