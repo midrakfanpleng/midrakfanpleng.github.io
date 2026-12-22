@@ -1,6 +1,6 @@
 # 02 - Anticvirus
 
-!(Anticvirus)[images/antivirus.png]
+![Anticvirus](images/antivirus.png)
 
 # Antivirus (โปรแกรมป้องกันไวรัส)
 
