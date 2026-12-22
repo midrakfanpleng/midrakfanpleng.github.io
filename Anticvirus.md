@@ -39,7 +39,7 @@ Antivirus จัดเป็น Preventative Control เนื่องจาก
 
 | No | Fullname | Student ID | Github Page |
 |:--:| :---     | :-------:  | :---:        |
-| 1  | Phannakorn Daranoi | 6630250257 | [phannakorn](https://phannakorn0257.github.io/Profile) |
-| 2  | Pakawat Chavapattanagul | 6630250346 | [pakawat](https://rapbeerpakawat-max.github.io/Profile) |
-| 3  | Auparima Iithianuntakasem | 6630250541 | [auparima](https://midrakfanpleng.github.io/Profile) |
-| 4  | Nichakorn Chaichalong | 6630250567 | [nichakorn](https://nichakornlee.github.io/Profile) |
+| 1  | Phannakorn Daranoi | 6630250257 | [phannakorn](https://phannakorn0257.github.io) |
+| 2  | Pakawat Chavapattanagul | 6630250346 | [pakawat](https://rapbeerpakawat-max.github.io) |
+| 3  | Auparima Iithianuntakasem | 6630250541 | [auparima](https://midrakfanpleng.github.io) |
+| 4  | Nichakorn Chaichalong | 6630250567 | [nichakorn](https://nichakornlee.github.io) |
