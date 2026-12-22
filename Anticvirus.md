@@ -33,7 +33,7 @@ Antivirus จัดเป็น Preventative Control เนื่องจาก
 - สแกนและตรวจสอบภัยคุกคามภายในอุปกรณ์
 
 ## รูปภาพสมาชิกในกลุ่ม
-![Group](imgs/group.jpg)
+![Group](images/group.jpg)
 
 ## รายชื่อสมาชิกในกลุ่ม Chill Guy
 
