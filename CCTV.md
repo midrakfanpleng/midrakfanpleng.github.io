@@ -34,7 +34,7 @@ CCTV จัดเป็น Detective Control เนื่องจากมี�
 ## รูปภาพสมาชิกในกลุ่ม
 ![Group](images/group.jpg)
 
-## รายชื่อสมาชิกในกลุ่ม Chill Guy
+## รายชื่อสมาชิกในกลุ่ม
 
 | No | Fullname | Student ID | Github Page |
 |:--:| :---     | :-------:  | :---:        |
