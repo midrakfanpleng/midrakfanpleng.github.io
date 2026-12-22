@@ -28,3 +28,15 @@ CCTV จัดเป็น Detective Control เนื่องจากมี�
 - ตรวจสอบเหตุการณ์โจรกรรม
 - บันทึกภาพเหตุการณ์เพื่อใช้ตรวจสอบย้อนหลัง
 - ช่วยระบุบุคคลหรือพฤติกรรมที่น่าสงสัย
+
+## รูปภาพสมาชิกในกลุ่ม
+![Group](imgs/group.jpg)
+
+## รายชื่อสมาชิกในกลุ่ม Chill Guy
+
+| No | Fullname | Student ID | Github Page |
+|:--:| :---     | :-------:  | :---:        |
+| 1  | Phannakorn Daranoi | 6630250257 |  |
+| 2  | Pakawat Chavapattanagul | 6630250346 |  |
+| 3  | Auparima Iithianuntakasem | 6630250541 |  |
+| 4  | Nichakorn Chaichalong | 6630250567 | [nichakorn](https://nichakornlee.github.io/Profile) |
