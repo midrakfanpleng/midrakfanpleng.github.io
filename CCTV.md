@@ -32,7 +32,7 @@ CCTV จัดเป็น Detective Control เนื่องจากมี�
 - ช่วยระบุบุคคลหรือพฤติกรรมที่น่าสงสัย
 
 ## รูปภาพสมาชิกในกลุ่ม
-![Group](imgs/group.jpg)
+![Group](images/group.jpg)
 
 ## รายชื่อสมาชิกในกลุ่ม Chill Guy
 
