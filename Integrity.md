@@ -1,250 +1,98 @@
-# Integrity - ความถูกต้องครบถ้วนของข้อมูลในด้านความมั่นคงปลอดภัยสารสนเทศ
+# Integrity
 
-### Understanding Data Accuracy, Consistency & Protection
+### Integrity in Security (ความถูกต้องและความครบถ้วนของข้อมูล)
 
-> **"Integrity ensures that information remains accurate, complete, and protected from unauthorized modification."**
-
-Integrity is one of the three fundamental principles of Information Security. It focuses on maintaining the accuracy, completeness, consistency, and trustworthiness of information and systems.
+> **"Integrity เป็นหนึ่งในองค์ประกอบหลักของหลักการรักษาความปลอดภัยสารสนเทศ หรือ CIA Triad ซึ่งประกอบด้วย Confidentiality, Integrity และ Availability โดย Integrity มีหน้าที่ป้องกันไม่ให้ข้อมูลถูกแก้ไข เปลี่ยนแปลง หรือลบโดยไม่ได้รับอนุญาต เพื่อให้ข้อมูลมีความถูกต้อง ครบถ้วน และน่าเชื่อถือ"**
 
 ---
 
-## Table of Contents
-
-1. [Introduction](#introduction)
-2. [Definition of Integrity](#definition)
-3. [Integrity in the CIA Triad](#cia-triad)
-4. [Types of Integrity](#types)
-5. [Common Threats to Integrity](#threats)
-6. [How to Protect Data Integrity](#protection)
-7. [Real-World Applications](#applications)
-8. [Conclusion](#conclusion)
+## 01. Keyword
+- **Accuracy :** ความถูกต้องของข้อมูล
+- **Completeness :** ความครบถ้วนของข้อมูล
+- **Consistency :** ความสอดคล้องของข้อมูล
+- **Unauthorized Modification :** การแก้ไขข้อมูลโดยไม่ได้รับอนุญาต
+- **Data Protection :** การปกป้องข้อมูล
 
 ---
-
-<a id="introduction"></a>
-
-## 01. Introduction
-
-Integrity is a fundamental principle of Information Security that ensures information remains accurate, complete, and reliable.
-
-It protects data from unauthorized modification, deletion, or destruction, whether caused intentionally or accidentally.
-
-Integrity plays an essential role in maintaining trust in information systems, databases, applications, and digital communication.
-
-**In simple terms:**
-
-Integrity means ensuring that information remains correct and unchanged unless modifications are properly authorized.
-
----
-
-<a id="definition"></a>
 
 ## 02. Definition of Integrity
 
-**Integrity** refers to the protection of information against improper modification or destruction while ensuring its accuracy, consistency, completeness, and authenticity.
+อ้างอิงจาก CISSP Glossary และ NIST Computer Security Resource Center
 
-It ensures that data is only modified by authorized individuals or processes and that any changes are properly controlled.
+**Definition จาก NIST**
 
-### Key Characteristics
+> **"Guarding against improper information modification or destruction, and includes ensuring information non-repudiation and authenticity."**
 
-- **Accuracy:** Information must be correct and free from errors.
-- **Completeness:** Information must not be missing or improperly deleted.
-- **Consistency:** Information must remain logically consistent across systems.
-- **Authenticity:** Information must be genuine and verifiable.
-- **Authorization:** Only permitted users or processes should modify information.
+**Integrity หมายถึง การป้องกันไม่ให้ข้อมูลถูกแก้ไข เปลี่ยนแปลง หรือทำลายอย่างไม่เหมาะสมหรือไม่ได้รับอนุญาต รวมถึงการรับรองว่าข้อมูลมีความถูกต้องแท้จริงและสามารถตรวจสอบแหล่งที่มาได้**
 
-### Examples
+**อธิบายเพิ่มเติม**
 
-- Bank account balances must not be changed without authorization.
-- Student grades must not be modified by unauthorized users.
-- Database records must not be deleted or altered without permission.
-- Files must remain unchanged during storage and transmission.
+ในด้าน Cybersecurity หลักการ Integrity ช่วยให้มั่นใจได้ว่าข้อมูลที่ถูกสร้าง จัดเก็บ หรือส่งผ่านระบบเครือข่าย จะยังคงมีความถูกต้องเหมือนเดิม และไม่มีบุคคลที่ไม่ได้รับอนุญาตเข้ามาแก้ไขข้อมูล
 
 ---
 
-<a id="cia-triad"></a>
+## 03. คำแปลด้วย GenAI
 
-## 03. Integrity in the CIA Triad
+**AI 1: ChatGPT** : การปกป้องข้อมูลจากการแก้ไขหรือทำลายอย่างไม่ถูกต้องหรือไม่ได้รับอนุญาต รวมถึงการทำให้มั่นใจว่าข้อมูลมีความถูกต้องแท้จริง สามารถยืนยันแหล่งที่มา และไม่สามารถปฏิเสธความรับผิดชอบต่อข้อมูลที่ส่งไปได้
 
-The CIA Triad is a fundamental model in Information Security consisting of three core principles.
-
-| Principle | Definition | Main Purpose |
-|---|---|---|
-| Confidentiality | Protecting information from unauthorized access | Keeping information private |
-| Integrity | Protecting information from unauthorized modification | Maintaining data accuracy |
-| Availability | Ensuring information is accessible when needed | Keeping systems accessible |
-
-### The Three Principles
-
-**1. Confidentiality**
-
-Ensures that sensitive information is only accessible to authorized individuals.
-
-**2. Integrity**
-
-Ensures that information remains accurate, complete, and protected from unauthorized modification.
-
-**3. Availability**
-
-Ensures that information and systems are accessible whenever authorized users need them.
-
-Integrity ensures that information remains trustworthy throughout its lifecycle.
+**AI 2: Google Gemini** : การรักษาความถูกต้องและความสมบูรณ์ของข้อมูล โดยป้องกันไม่ให้ข้อมูลถูกเปลี่ยนแปลงหรือถูกทำลายโดยไม่ได้รับอนุญาต รวมถึงการรับรองความน่าเชื่อถือและความแท้จริงของข้อมูล
 
 ---
 
-<a id="types"></a>
+## 04. Integrity Example 
 
-## 04. Types of Integrity
+ตัวอย่างการใช้งาน Integrity ในชีวิตประจำวันและระบบเทคโนโลยี
 
-Integrity in Information Security can be divided into two important areas.
+### 1 Online Banking (ระบบธนาคารออนไลน์)
 
-### 4.1 Data Integrity
+> ป้องกันไม่ให้บุคคลอื่นแก้ไขจำนวนเงินหรือเลขบัญชีระหว่างการทำธุรกรรม เพื่อให้ข้อมูลการโอนเงินถูกต้องตามที่ผู้ใช้ระบุ
 
-Data Integrity refers to maintaining the accuracy, consistency, and completeness of data throughout its lifecycle.
+### 2 Student Database (ระบบฐานข้อมูลนักศึกษา)
 
-It ensures that information is not modified, corrupted, or deleted without proper authorization.
+> ป้องกันการแก้ไขคะแนนสอบหรือผลการเรียนโดยไม่ได้รับอนุญาต เพื่อให้ข้อมูลผลการเรียนมีความถูกต้อง
 
-**Example:**
+### 3 File Integrity Check (การตรวจสอบความถูกต้องของไฟล์)
 
-A bank account contains $10,000. If an attacker changes the balance to $100,000 without authorization, Data Integrity has been compromised.
+> ใช้ Hash เช่น SHA-256 เพื่อตรวจสอบว่าไฟล์ถูกเปลี่ยนแปลงระหว่างการดาวน์โหลดหรือไม่ โดยเปรียบเทียบค่า Hash ของไฟล์
 
-### 4.2 System Integrity
+### 4 Medical Records (ระบบเวชระเบียน)
 
-System Integrity refers to maintaining the correctness and reliability of a system, ensuring that it operates according to its intended design without unauthorized modification or interference.
-
-**Example:**
-
-An attacker modifies system files or software code to change how a program operates without the developer's authorization.
+> ป้องกันการแก้ไขประวัติการรักษาและข้อมูลผู้ป่วยโดยไม่ได้รับอนุญาต เพื่อให้แพทย์สามารถใช้ข้อมูลที่ถูกต้องในการรักษา
 
 ---
 
-<a id="threats"></a>
+## 05. How Integrity Works
 
-## 05. Common Threats to Integrity
+ตัวอย่างการตรวจสอบ Integrity ด้วย Hash Function เช่น SHA-256
 
-Several security threats can compromise the integrity of information and systems.
+### ขั้นตอนการทำงาน
 
-| Threat | Description |
-|---|---|
-| Unauthorized Modification | Changing information without permission |
-| Data Deletion | Deleting information without authorization |
-| Malware | Malicious software that can modify or destroy data |
-| Ransomware | Malware that encrypts data and demands payment |
-| Human Error | Accidental modification or deletion caused by users |
-| SQL Injection | An attack that may allow unauthorized modification or deletion of database records |
+1.**Original Data**: ผู้ส่งสร้างไฟล์ต้นฉบับ
 
-### Real-World Scenario
+2.**Generate Hash**: ระบบนำไฟล์ไปคำนวณค่า Hash ด้วย SHA-256
 
-An attacker gains unauthorized access to a university database and changes student grades.
+3.**Transfer Data**: ส่งไฟล์ไปยังผู้รับ
 
-This situation compromises Data Integrity because the information no longer reflects the original authorized records.
+4.**Verify Hash**: ผู้รับคำนวณค่า Hash ของไฟล์ที่ได้รับอีกครั้ง
 
----
+5.**Compare Hash**: เปรียบเทียบค่า Hash ทั้งสองชุด
 
-<a id="protection"></a>
+ผลลัพธ์ที่ได้
+> **กรณีที่ 1: Hash ตรงกัน**
+> 
+> ข้อมูลไม่มีการเปลี่ยนแปลงที่ตรวจพบจากการเปรียบเทียบ Hash
 
-## 06. How to Protect Data Integrity
 
-Organizations use various security mechanisms to protect and verify data integrity.
-
-| Security Mechanism | Function |
-|---|---|
-| Hashing (SHA-256) | Detecting whether data has been modified |
-| Digital Signatures | Verifying data authenticity and integrity |
-| Access Control | Restricting who can access or modify information |
-| Database Constraints | Preventing invalid or inconsistent data |
-| Audit Logs | Recording changes and activities within a system |
-| Backup & Recovery | Restoring data after damage or loss |
-
-### 6.1 Hashing
-
-Hashing is a security technique that converts data into a fixed-length value called a hash.
-
-When the original data changes, its resulting hash will generally change as well. This allows systems to detect whether information has been modified.
-
-**Example: Data Integrity Verification**
-
-**Original Data**
-```text
-Student Score: 85
-SHA-256 → Hash A
-```
-
-**Modified Data**
-```text
-Student Score: 95
-SHA-256 → Hash B
-```
-
-**Verification Result:**
-```text
-Hash A ≠ Hash B
-```
-
-The difference indicates that the data has changed.
-
-*Note: Hashing alone cannot identify who modified the data or prove which version is authentic.*
-
-### 6.2 Digital Signatures
-
-Digital signatures use cryptographic techniques to verify the authenticity of a digital message or document and detect unauthorized modifications.
-
-### 6.3 Access Control
-
-Access Control restricts system permissions so that only authorized users can view, modify, or delete specific information.
-
-### 6.4 Audit Logs
-
-Audit Logs record activities and changes within a system, helping administrators identify suspicious behavior and investigate unauthorized modifications.
+> **กรณีที่ 2: Hash ไม่ตรงกัน**
+> 
+> ข้อมูลอาจถูกเปลี่ยนแปลงหรือเสียหายระหว่างทาง
 
 ---
 
-<a id="applications"></a>
+## 06. References
 
-## 07. Real-World Applications
+1. [NIST – Computer Security Resource Center (CSRC)](https://csrc.nist.gov/glossary/term/integrity?utm_source=chatgpt.com)
+2. [NIST – Data Integrity](https://csrc.nist.gov/glossary/term/data_integrity?utm_source=chatgpt.com)
+3. [NIST SP 800-12 Rev. 1 – An Introduction to Information Security](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-12r1.pdf?utm_source=chatgpt.com#page=13)
+4. [ISC2 – CISSP Student Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary?utm_source=chatgpt.com)
 
-Integrity is essential in many industries and information systems.
-
-### Banking Systems
-Protecting account balances, financial transactions, and customer information from unauthorized changes.
-
-### Healthcare Systems
-Maintaining accurate patient records, medical histories, and treatment information.
-
-### Educational Systems
-Preventing unauthorized changes to student grades, academic records, and examination results.
-
-### E-Commerce
-Maintaining accurate product prices, orders, inventory, and payment information.
-
-### Cloud Storage
-Verifying file integrity during data storage, synchronization, and transmission.
-
----
-
-<a id="conclusion"></a>
-
-## 08. Conclusion
-
-Integrity is a fundamental component of Information Security that focuses on maintaining the accuracy, completeness, consistency, and trustworthiness of information and systems.
-
-It protects data against unauthorized modification, deletion, or destruction, ensuring that information remains reliable and can be trusted.
-
-By implementing security mechanisms such as hashing, digital signatures, access control, audit logs, and backup systems, organizations can reduce the risk of data manipulation and maintain information integrity.
-
-> **Key Takeaway:**
->
-> Integrity ensures that information remains accurate, complete, authentic, and protected from unauthorized modification.
-
----
-
-## Further Reading & References
-
-1. [NIST – Integrity Glossary](https://csrc.nist.gov/glossary/term/integrity)
-2. [NIST – Data Integrity](https://csrc.nist.gov/glossary/term/data_integrity)
-3. [NIST SP 800-12 Rev. 1 – An Introduction to Information Security](https://csrc.nist.gov/pubs/sp/800/12/r1/final)
-4. [NIST SP 1800-26 – Data Integrity](https://www.nccoe.nist.gov/publication/1800-26/VolA/1800-26A.html)
-
----
-
-<sub>Document: Integrity.md | Category: Cybersecurity & Information Security</sub>
