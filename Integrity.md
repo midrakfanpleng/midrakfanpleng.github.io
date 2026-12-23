@@ -1,5 +1,7 @@
 # Integrity
 
+![1](images/1.jpg)
+
 ### Integrity in Security (ความถูกต้องและความครบถ้วนของข้อมูล)
 
 > **"Integrity เป็นหนึ่งในองค์ประกอบหลักของหลักการรักษาความปลอดภัยสารสนเทศ หรือ CIA Triad ซึ่งประกอบด้วย Confidentiality, Integrity และ Availability โดย Integrity มีหน้าที่ป้องกันไม่ให้ข้อมูลถูกแก้ไข เปลี่ยนแปลง หรือลบโดยไม่ได้รับอนุญาต เพื่อให้ข้อมูลมีความถูกต้อง ครบถ้วน และน่าเชื่อถือ"**
@@ -62,6 +64,8 @@
 ---
 
 ## 05. How Integrity Works
+
+![2](images/2.jpg)
 
 ตัวอย่างการตรวจสอบ Integrity ด้วย Hash Function เช่น SHA-256
 
