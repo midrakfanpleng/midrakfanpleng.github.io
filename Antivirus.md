@@ -39,7 +39,7 @@ Antivirus จัดเป็น Preventative Control เนื่องจาก
 
 | No | Fullname | Student ID | Github Page |
 |:--:| :---     | :-------:  | :---:        |
-| 1  | Phannakorn Daranoi | 6630250257 | [phannakorn](https://phannakorn0257.github.io) |
-| 2  | Pakawat Chavapattanagul | 6630250346 | [pakawat](https://rapbeerpakawat-max.github.io) |
-| 3  | Auparima Iithianuntakasem | 6630250541 | [auparima](https://midrakfanpleng.github.io) |
-| 4  | Nichakorn Chaichalong | 6630250567 | [nichakorn](https://nichakornlee.github.io) |
+| 1  | Phannakorn Daranoi | 6630250257 | [CCTV](https://phannakorn0257.github.io/CCTV),[Antivirus](https://phannakorn0257.github.io/Antivirus) |
+| 2  | Pakawat Chavapattanagul | 6630250346 | [CCTV](https://rapbeerpakawat-max.github.io/CCTV),[Antivirus](https://rapbeerpakawat-max.github.io/Antivirus) |
+| 3  | Auparima Iithianuntakasem | 6630250541 | [CCTV](https://midrakfanpleng.github.io/CCTV),[Antivirus](https://midrakfanpleng.github.io/Antivirus) |
+| 4  | Nichakorn Chaichalong | 6630250567 | [CCTV](https://nichakornlee.github.io/CCTV),[Antivirus](https://nichakornlee.github.io/Antivirus) |
